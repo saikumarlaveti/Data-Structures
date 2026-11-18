@@ -2,6 +2,7 @@ package RevisionTopics.Java_8_Features.Phase_3_StreamAPI.Parallel_Streams;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.stream.Collectors;
 
 public class ParraelStreams {
     public static void main(String[] args) {

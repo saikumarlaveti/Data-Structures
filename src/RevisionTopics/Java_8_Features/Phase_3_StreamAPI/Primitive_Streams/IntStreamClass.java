@@ -1,6 +1,10 @@
 package RevisionTopics.Java_8_Features.Phase_3_StreamAPI.Primitive_Streams;
 
 import java.util.Arrays;
+import java.util.Comparator;
+import java.util.List;
+import java.util.OptionalInt;
+import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 import java.util.stream.Stream;
 
@@ -60,8 +64,8 @@ public class IntStreamClass {
         System.out.println(result4);
 
         System.out.println("Q5. Find the maximum value.");
-        int[] numbers = {45, 90, 25, 100, 60, 80};
-        OptionalInt result5 = IntStream.of(numbers).max();
+        int[] numbers22 = {45, 90, 25, 100, 60, 80};
+        OptionalInt result5 = IntStream.of(numbers22).max();
         System.out.println(result5);
 
         System.out.println("Q6. Find all even numbers from 1 to 30 and calculate their sum.");

@@ -1,33 +1,23 @@
 class Practice{
-    public  static int maxOfConsecutiveElements(int[] arr,int k){
-        int max ;
-        int sum = 0;
-        for(int i= 0;i<=arr.length-k;i++){
-            max = 0;
-            for(int j = i;j<k+i;j++){
-                max += arr[j];
+    public static int minSum(int[] arr,int target){
+        int left = 0;
+        int sum  = 0;
+        int minLenght = Integer.MAX_VALUE;
+        for (int right=0;right<arr.length;right++){
+            sum += arr[right];
+
+            while(sum>=target){
+                int currentLength = right-left+1;
+                 minLenght = Math.min(minLenght,currentLength);
+                 sum -= arr[left];
+                 left++;
             }
-            sum = Math.max(max,sum);
         }
-        return sum;
+        return minLenght==Integer.MAX_VALUE?0:minLenght;
     }
-
-    public static int slidingWindow(int[] arr, int k){
-        int max = 0;
-        int sum = 0;
-        for(int i = 0;i<k;i++){
-            sum += arr[i];
-        }
-        for(int i =k;i<arr.length;i++){
-            sum = sum - arr[i-k]+arr[i];
-            max  = Math.max(sum,max);
-        }
-        return max;
-    }
-
     public static void main(String[] args) {
-        int[] arr = {2,3,1,5,4};
-        System.out.println(maxOfConsecutiveElements(arr,3));
-        System.out.println(slidingWindow(arr,3));
+        int[] arr = {2, 3, 1, 2, 4, 3};
+        int target = 7;
+        System.out.println(minSum(arr,target));
     }
 }

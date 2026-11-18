@@ -17,7 +17,7 @@ public class Converting_IntStream_to_OtherTypes {
         List<String> list2 = IntStream.rangeClosed(1,5).mapToObj(n->"Number:" + n).collect(Collectors.toList());
         System.out.println(list2); // [Number:1, Number:2, Number:3, Number:4, Number:5]
 
-        // 3.mapToLong() — IntStream to LongStream
+        // 3.mapToLong() — IntStream to LongStreamClass
         LongStream longStream = IntStream.rangeClosed(1,5).mapToLong(n->(long)n);
         longStream.forEach(System.out::println);  // 1 2 3 4 5
 

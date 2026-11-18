@@ -1,6 +1,7 @@
 package RevisionTopics.Java_8_Features.Phase_3_StreamAPI.Primitive_Streams;
 
 import java.util.*;
+import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 import java.util.stream.Stream;
 
