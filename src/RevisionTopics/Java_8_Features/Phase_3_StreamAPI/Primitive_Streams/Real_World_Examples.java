@@ -18,7 +18,6 @@ public class Real_World_Examples {
                 result.remove(word.charAt(left));
                 left++;
             }
-
             // Add the current character
             result.add(word.charAt(right));
 
