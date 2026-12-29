@@ -1,4 +1,4 @@
-package DSA_360.Day_01.ScannerMethods;
+package DSA_360.Day_01_RoadMap.ScannerMethods;
 
 import java.util.Arrays;
 import java.util.Scanner;

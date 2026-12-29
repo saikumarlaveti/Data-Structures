@@ -1,6 +1,5 @@
-package DSA_360.Day_01.ScannerMethods;
+package DSA_360.Day_01_RoadMap.ScannerMethods;
 
-import javax.imageio.IIOException;
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;
